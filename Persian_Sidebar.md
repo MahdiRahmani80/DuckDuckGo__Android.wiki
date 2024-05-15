@@ -1,1 +1,2 @@
 Persian | فارسی
+English
