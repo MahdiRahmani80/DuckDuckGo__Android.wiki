@@ -20,7 +20,9 @@
 
 خوب فعلا من خوام برای شروع از یکی از آسون ترین قسمت های این برنامه شروع کنم، یعنی کامپوننت about [این جای کد منظورمه](https://github.com/MahdiRahmani80/DuckDuckGo__Android/tree/develop/app/src/main/java/com/duckduckgo/app/about)
 توی این قسمت کد های های قسمت درباره ما برنامه داک داک گو هست.
+***
+> پیشنهاد میکنم برنامه رو از کامپوننت about بخونید، هم سعی شده ساده توضیح داده بشه و هم جای آسونی هست تا متوجه بشید برنامه چطوری داره کار میکنه
 ## ویکی فارسی
-- #### [کامپوننت درباره ما](https://github.com/MahdiRahmani80/DuckDuckGo__Android/wiki/%DA%A9%D8%A7%D9%85%D9%BE%D9%88%D9%86%D9%86%D8%AA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7)
+- #### [کامپوننت درباره ما (about)](https://github.com/MahdiRahmani80/DuckDuckGo__Android/wiki/%DA%A9%D8%A7%D9%85%D9%BE%D9%88%D9%86%D9%86%D8%AA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%85%D8%A7)
 
 </div>
